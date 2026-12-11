@@ -17,6 +17,7 @@ menu:
 
 ## Education
 
+{{< about-item date="2027" >}}Institute of Network Engineering, National Yang Ming Chiao Tung University (NYCU){{< /about-item >}}
 {{< about-item date="Aug 2026–Jun 2027" >}}Exchange student, Department of Information Technology, Uppsala University{{< /about-item >}}
 {{< about-item date="Aug 2023–Jun 2027" >}}Department of Computer Science and Information Engineering, National Taiwan Normal University{{< /about-item >}}
 

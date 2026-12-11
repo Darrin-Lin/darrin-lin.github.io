@@ -9,6 +9,7 @@ menu:
 
 ## Education
 
+{{< about-item date="2027" >}}國立陽明交通大學網路工程研究所碩士班{{< /about-item >}}
 {{< about-item date="Aug 2026–Jun 2027" >}}Uppsala University Information Technology 系交換學生{{< /about-item >}}
 {{< about-item date="Aug 2023–Jun 2027" >}}國立臺灣師範大學資訊工程學系{{< /about-item >}}
 
